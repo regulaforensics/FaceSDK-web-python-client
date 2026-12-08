@@ -96,6 +96,7 @@ class SearchApi:
             '200': "SearchResult",
             '201': "SearchPerson",
             '400': "SearchBadParams",
+            '401': "LoginError",
         }
         response_data = self.api_client.call_api(
             *_param,
@@ -172,6 +173,7 @@ class SearchApi:
             '200': "SearchResult",
             '201': "SearchPerson",
             '400': "SearchBadParams",
+            '401': "LoginError",
         }
         response_data = self.api_client.call_api(
             *_param,
@@ -248,6 +250,7 @@ class SearchApi:
             '200': "SearchResult",
             '201': "SearchPerson",
             '400': "SearchBadParams",
+            '401': "LoginError",
         }
         response_data = self.api_client.call_api(
             *_param,

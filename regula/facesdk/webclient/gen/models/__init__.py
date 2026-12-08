@@ -57,6 +57,9 @@ if __import__("typing").TYPE_CHECKING:
     from regula.facesdk.webclient.gen.models.image_page_items import ImagePageItems
     from regula.facesdk.webclient.gen.models.image_source import ImageSource
     from regula.facesdk.webclient.gen.models.liveness_type import LivenessType
+    from regula.facesdk.webclient.gen.models.login_error import LoginError
+    from regula.facesdk.webclient.gen.models.login_request import LoginRequest
+    from regula.facesdk.webclient.gen.models.login_response import LoginResponse
     from regula.facesdk.webclient.gen.models.match_and_search_request import MatchAndSearchRequest
     from regula.facesdk.webclient.gen.models.match_and_search_request_images_item import MatchAndSearchRequestImagesItem
     from regula.facesdk.webclient.gen.models.match_and_search_response import MatchAndSearchResponse
@@ -160,6 +163,9 @@ from regula.facesdk.webclient.gen.models.image_page import ImagePage
 from regula.facesdk.webclient.gen.models.image_page_items import ImagePageItems
 from regula.facesdk.webclient.gen.models.image_source import ImageSource
 from regula.facesdk.webclient.gen.models.liveness_type import LivenessType
+from regula.facesdk.webclient.gen.models.login_error import LoginError
+from regula.facesdk.webclient.gen.models.login_request import LoginRequest
+from regula.facesdk.webclient.gen.models.login_response import LoginResponse
 from regula.facesdk.webclient.gen.models.match_and_search_request import MatchAndSearchRequest
 from regula.facesdk.webclient.gen.models.match_and_search_request_images_item import MatchAndSearchRequestImagesItem
 from regula.facesdk.webclient.gen.models.match_and_search_response import MatchAndSearchResponse

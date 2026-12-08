@@ -95,6 +95,7 @@ class GroupApi:
         _response_types_map: Dict[str, Optional[str]] = {
             '201': "Group",
             '400': "OperationLog",
+            '401': "LoginError",
         }
         response_data = self.api_client.call_api(
             *_param,
@@ -166,6 +167,7 @@ class GroupApi:
         _response_types_map: Dict[str, Optional[str]] = {
             '201': "Group",
             '400': "OperationLog",
+            '401': "LoginError",
         }
         response_data = self.api_client.call_api(
             *_param,
@@ -237,6 +239,7 @@ class GroupApi:
         _response_types_map: Dict[str, Optional[str]] = {
             '201': "Group",
             '400': "OperationLog",
+            '401': "LoginError",
         }
         response_data = self.api_client.call_api(
             *_param,
@@ -382,6 +385,7 @@ class GroupApi:
 
         _response_types_map: Dict[str, Optional[str]] = {
             '204': None,
+            '401': "LoginError",
             '404': "OperationLog",
         }
         response_data = self.api_client.call_api(
@@ -453,6 +457,7 @@ class GroupApi:
 
         _response_types_map: Dict[str, Optional[str]] = {
             '204': None,
+            '401': "LoginError",
             '404': "OperationLog",
         }
         response_data = self.api_client.call_api(
@@ -524,6 +529,7 @@ class GroupApi:
 
         _response_types_map: Dict[str, Optional[str]] = {
             '204': None,
+            '401': "LoginError",
             '404': "OperationLog",
         }
         response_data = self.api_client.call_api(
@@ -662,6 +668,7 @@ class GroupApi:
         _response_types_map: Dict[str, Optional[str]] = {
             '200': "GroupPage",
             '400': "OperationLog",
+            '401': "LoginError",
         }
         response_data = self.api_client.call_api(
             *_param,
@@ -737,6 +744,7 @@ class GroupApi:
         _response_types_map: Dict[str, Optional[str]] = {
             '200': "GroupPage",
             '400': "OperationLog",
+            '401': "LoginError",
         }
         response_data = self.api_client.call_api(
             *_param,
@@ -812,6 +820,7 @@ class GroupApi:
         _response_types_map: Dict[str, Optional[str]] = {
             '200': "GroupPage",
             '400': "OperationLog",
+            '401': "LoginError",
         }
         response_data = self.api_client.call_api(
             *_param,
@@ -960,6 +969,7 @@ class GroupApi:
         _response_types_map: Dict[str, Optional[str]] = {
             '200': "PersonsPage",
             '400': "OperationLog",
+            '401': "LoginError",
             '404': "OperationLog",
         }
         response_data = self.api_client.call_api(
@@ -1040,6 +1050,7 @@ class GroupApi:
         _response_types_map: Dict[str, Optional[str]] = {
             '200': "PersonsPage",
             '400': "OperationLog",
+            '401': "LoginError",
             '404': "OperationLog",
         }
         response_data = self.api_client.call_api(
@@ -1120,6 +1131,7 @@ class GroupApi:
         _response_types_map: Dict[str, Optional[str]] = {
             '200': "PersonsPage",
             '400': "OperationLog",
+            '401': "LoginError",
             '404': "OperationLog",
         }
         response_data = self.api_client.call_api(
@@ -1264,6 +1276,7 @@ class GroupApi:
         _response_types_map: Dict[str, Optional[str]] = {
             '200': "Group",
             '400': "OperationLog",
+            '401': "LoginError",
             '404': "OperationLog",
         }
         response_data = self.api_client.call_api(
@@ -1336,6 +1349,7 @@ class GroupApi:
         _response_types_map: Dict[str, Optional[str]] = {
             '200': "Group",
             '400': "OperationLog",
+            '401': "LoginError",
             '404': "OperationLog",
         }
         response_data = self.api_client.call_api(
@@ -1408,6 +1422,7 @@ class GroupApi:
         _response_types_map: Dict[str, Optional[str]] = {
             '200': "Group",
             '400': "OperationLog",
+            '401': "LoginError",
             '404': "OperationLog",
         }
         response_data = self.api_client.call_api(
@@ -1546,6 +1561,7 @@ class GroupApi:
         _response_types_map: Dict[str, Optional[str]] = {
             '204': None,
             '400': "OperationLog",
+            '401': "LoginError",
             '404': "OperationLog",
         }
         response_data = self.api_client.call_api(
@@ -1622,6 +1638,7 @@ class GroupApi:
         _response_types_map: Dict[str, Optional[str]] = {
             '204': None,
             '400': "OperationLog",
+            '401': "LoginError",
             '404': "OperationLog",
         }
         response_data = self.api_client.call_api(
@@ -1698,6 +1715,7 @@ class GroupApi:
         _response_types_map: Dict[str, Optional[str]] = {
             '204': None,
             '400': "OperationLog",
+            '401': "LoginError",
             '404': "OperationLog",
         }
         response_data = self.api_client.call_api(
@@ -1852,6 +1870,7 @@ class GroupApi:
         _response_types_map: Dict[str, Optional[str]] = {
             '204': None,
             '400': "OperationLog",
+            '401': "LoginError",
             '404': "OperationLog",
         }
         response_data = self.api_client.call_api(
@@ -1928,6 +1947,7 @@ class GroupApi:
         _response_types_map: Dict[str, Optional[str]] = {
             '204': None,
             '400': "OperationLog",
+            '401': "LoginError",
             '404': "OperationLog",
         }
         response_data = self.api_client.call_api(
@@ -2004,6 +2024,7 @@ class GroupApi:
         _response_types_map: Dict[str, Optional[str]] = {
             '204': None,
             '400': "OperationLog",
+            '401': "LoginError",
             '404': "OperationLog",
         }
         response_data = self.api_client.call_api(

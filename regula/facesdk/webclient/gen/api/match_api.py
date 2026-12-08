@@ -95,6 +95,7 @@ class MatchApi:
 
         _response_types_map: Dict[str, Optional[str]] = {
             '200': "DetectResponse",
+            '401': "LoginError",
             '403': None,
         }
         response_data = self.api_client.call_api(
@@ -167,6 +168,7 @@ class MatchApi:
 
         _response_types_map: Dict[str, Optional[str]] = {
             '200': "DetectResponse",
+            '401': "LoginError",
             '403': None,
         }
         response_data = self.api_client.call_api(
@@ -239,6 +241,7 @@ class MatchApi:
 
         _response_types_map: Dict[str, Optional[str]] = {
             '200': "DetectResponse",
+            '401': "LoginError",
             '403': None,
         }
         response_data = self.api_client.call_api(
@@ -386,6 +389,7 @@ class MatchApi:
 
         _response_types_map: Dict[str, Optional[str]] = {
             '200': "MatchResponse",
+            '401': "LoginError",
             '403': None,
         }
         response_data = self.api_client.call_api(
@@ -458,6 +462,7 @@ class MatchApi:
 
         _response_types_map: Dict[str, Optional[str]] = {
             '200': "MatchResponse",
+            '401': "LoginError",
             '403': None,
         }
         response_data = self.api_client.call_api(
@@ -530,6 +535,7 @@ class MatchApi:
 
         _response_types_map: Dict[str, Optional[str]] = {
             '200': "MatchResponse",
+            '401': "LoginError",
             '403': None,
         }
         response_data = self.api_client.call_api(
@@ -677,6 +683,7 @@ class MatchApi:
 
         _response_types_map: Dict[str, Optional[str]] = {
             '200': "MatchAndSearchResponse",
+            '401': "LoginError",
             '403': None,
         }
         response_data = self.api_client.call_api(
@@ -749,6 +756,7 @@ class MatchApi:
 
         _response_types_map: Dict[str, Optional[str]] = {
             '200': "MatchAndSearchResponse",
+            '401': "LoginError",
             '403': None,
         }
         response_data = self.api_client.call_api(
@@ -821,6 +829,7 @@ class MatchApi:
 
         _response_types_map: Dict[str, Optional[str]] = {
             '200': "MatchAndSearchResponse",
+            '401': "LoginError",
             '403': None,
         }
         response_data = self.api_client.call_api(

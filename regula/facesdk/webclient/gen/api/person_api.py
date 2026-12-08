@@ -101,6 +101,7 @@ class PersonApi:
         _response_types_map: Dict[str, Optional[str]] = {
             '200': "AddImageToPersonResponse",
             '400': "OperationLog",
+            '401': "LoginError",
             '404': "OperationLog",
         }
         response_data = self.api_client.call_api(
@@ -177,6 +178,7 @@ class PersonApi:
         _response_types_map: Dict[str, Optional[str]] = {
             '200': "AddImageToPersonResponse",
             '400': "OperationLog",
+            '401': "LoginError",
             '404': "OperationLog",
         }
         response_data = self.api_client.call_api(
@@ -253,6 +255,7 @@ class PersonApi:
         _response_types_map: Dict[str, Optional[str]] = {
             '200': "AddImageToPersonResponse",
             '400': "OperationLog",
+            '401': "LoginError",
             '404': "OperationLog",
         }
         response_data = self.api_client.call_api(
@@ -402,6 +405,7 @@ class PersonApi:
 
         _response_types_map: Dict[str, Optional[str]] = {
             '201': "Person",
+            '401': "LoginError",
             '400': "OperationLog",
         }
         response_data = self.api_client.call_api(
@@ -473,6 +477,7 @@ class PersonApi:
 
         _response_types_map: Dict[str, Optional[str]] = {
             '201': "Person",
+            '401': "LoginError",
             '400': "OperationLog",
         }
         response_data = self.api_client.call_api(
@@ -544,6 +549,7 @@ class PersonApi:
 
         _response_types_map: Dict[str, Optional[str]] = {
             '201': "Person",
+            '401': "LoginError",
             '400': "OperationLog",
         }
         response_data = self.api_client.call_api(
@@ -695,6 +701,7 @@ class PersonApi:
         _response_types_map: Dict[str, Optional[str]] = {
             '204': None,
             '400': "OperationLog",
+            '401': "LoginError",
             '404': "OperationLog",
         }
         response_data = self.api_client.call_api(
@@ -771,6 +778,7 @@ class PersonApi:
         _response_types_map: Dict[str, Optional[str]] = {
             '204': None,
             '400': "OperationLog",
+            '401': "LoginError",
             '404': "OperationLog",
         }
         response_data = self.api_client.call_api(
@@ -847,6 +855,7 @@ class PersonApi:
         _response_types_map: Dict[str, Optional[str]] = {
             '204': None,
             '400': "OperationLog",
+            '401': "LoginError",
             '404': "OperationLog",
         }
         response_data = self.api_client.call_api(
@@ -984,6 +993,7 @@ class PersonApi:
         _response_types_map: Dict[str, Optional[str]] = {
             '204': None,
             '400': "OperationLog",
+            '401': "LoginError",
             '404': "OperationLog",
         }
         response_data = self.api_client.call_api(
@@ -1056,6 +1066,7 @@ class PersonApi:
         _response_types_map: Dict[str, Optional[str]] = {
             '204': None,
             '400': "OperationLog",
+            '401': "LoginError",
             '404': "OperationLog",
         }
         response_data = self.api_client.call_api(
@@ -1128,6 +1139,7 @@ class PersonApi:
         _response_types_map: Dict[str, Optional[str]] = {
             '204': None,
             '400': "OperationLog",
+            '401': "LoginError",
             '404': "OperationLog",
         }
         response_data = self.api_client.call_api(
@@ -1270,6 +1282,7 @@ class PersonApi:
         _response_types_map: Dict[str, Optional[str]] = {
             '200': "GroupPage",
             '400': "OperationLog",
+            '401': "LoginError",
             '404': "OperationLog",
         }
         response_data = self.api_client.call_api(
@@ -1350,6 +1363,7 @@ class PersonApi:
         _response_types_map: Dict[str, Optional[str]] = {
             '200': "GroupPage",
             '400': "OperationLog",
+            '401': "LoginError",
             '404': "OperationLog",
         }
         response_data = self.api_client.call_api(
@@ -1430,6 +1444,7 @@ class PersonApi:
         _response_types_map: Dict[str, Optional[str]] = {
             '200': "GroupPage",
             '400': "OperationLog",
+            '401': "LoginError",
             '404': "OperationLog",
         }
         response_data = self.api_client.call_api(
@@ -1582,6 +1597,7 @@ class PersonApi:
         _response_types_map: Dict[str, Optional[str]] = {
             '200': "ImagePage",
             '400': "OperationLog",
+            '401': "LoginError",
             '404': "OperationLog",
         }
         response_data = self.api_client.call_api(
@@ -1662,6 +1678,7 @@ class PersonApi:
         _response_types_map: Dict[str, Optional[str]] = {
             '200': "ImagePage",
             '400': "OperationLog",
+            '401': "LoginError",
             '404': "OperationLog",
         }
         response_data = self.api_client.call_api(
@@ -1742,6 +1759,7 @@ class PersonApi:
         _response_types_map: Dict[str, Optional[str]] = {
             '200': "ImagePage",
             '400': "OperationLog",
+            '401': "LoginError",
             '404': "OperationLog",
         }
         response_data = self.api_client.call_api(
@@ -1890,6 +1908,7 @@ class PersonApi:
         _response_types_map: Dict[str, Optional[str]] = {
             '404': "OperationLog",
             '400': "OperationLog",
+            '401': "LoginError",
             '200': "bytearray",
         }
         response_data = self.api_client.call_api(
@@ -1966,6 +1985,7 @@ class PersonApi:
         _response_types_map: Dict[str, Optional[str]] = {
             '404': "OperationLog",
             '400': "OperationLog",
+            '401': "LoginError",
             '200': "bytearray",
         }
         response_data = self.api_client.call_api(
@@ -2042,6 +2062,7 @@ class PersonApi:
         _response_types_map: Dict[str, Optional[str]] = {
             '404': "OperationLog",
             '400': "OperationLog",
+            '401': "LoginError",
             '200': "bytearray",
         }
         response_data = self.api_client.call_api(
@@ -2180,6 +2201,7 @@ class PersonApi:
         _response_types_map: Dict[str, Optional[str]] = {
             '200': "Person",
             '400': "OperationLog",
+            '401': "LoginError",
             '404': "OperationLog",
         }
         response_data = self.api_client.call_api(
@@ -2252,6 +2274,7 @@ class PersonApi:
         _response_types_map: Dict[str, Optional[str]] = {
             '200': "Person",
             '400': "OperationLog",
+            '401': "LoginError",
             '404': "OperationLog",
         }
         response_data = self.api_client.call_api(
@@ -2324,6 +2347,7 @@ class PersonApi:
         _response_types_map: Dict[str, Optional[str]] = {
             '200': "Person",
             '400': "OperationLog",
+            '401': "LoginError",
             '404': "OperationLog",
         }
         response_data = self.api_client.call_api(
@@ -2462,6 +2486,7 @@ class PersonApi:
         _response_types_map: Dict[str, Optional[str]] = {
             '204': None,
             '400': "OperationLog",
+            '401': "LoginError",
             '404': "OperationLog",
         }
         response_data = self.api_client.call_api(
@@ -2538,6 +2563,7 @@ class PersonApi:
         _response_types_map: Dict[str, Optional[str]] = {
             '204': None,
             '400': "OperationLog",
+            '401': "LoginError",
             '404': "OperationLog",
         }
         response_data = self.api_client.call_api(
@@ -2614,6 +2640,7 @@ class PersonApi:
         _response_types_map: Dict[str, Optional[str]] = {
             '204': None,
             '400': "OperationLog",
+            '401': "LoginError",
             '404': "OperationLog",
         }
         response_data = self.api_client.call_api(

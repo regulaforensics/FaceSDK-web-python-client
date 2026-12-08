@@ -10,6 +10,7 @@ __version__ = "1.0.0"
 
 # Define package exports
 __all__ = [
+    "AuthorizationApi",
     "GroupApi",
     "HealthcheckApi",
     "Liveness20Api",
@@ -75,6 +76,9 @@ __all__ = [
     "ImagePageItems",
     "ImageSource",
     "LivenessType",
+    "LoginError",
+    "LoginRequest",
+    "LoginResponse",
     "MatchAndSearchRequest",
     "MatchAndSearchRequestImagesItem",
     "MatchAndSearchResponse",
@@ -124,6 +128,7 @@ __all__ = [
 
 if __import__("typing").TYPE_CHECKING:
     # import apis into sdk package
+    from regula.facesdk.webclient.gen.api.authorization_api import AuthorizationApi as AuthorizationApi
     from regula.facesdk.webclient.gen.api.group_api import GroupApi as GroupApi
     from regula.facesdk.webclient.gen.api.healthcheck_api import HealthcheckApi as HealthcheckApi
     from regula.facesdk.webclient.gen.api.liveness20_api import Liveness20Api as Liveness20Api
@@ -193,6 +198,9 @@ if __import__("typing").TYPE_CHECKING:
     from regula.facesdk.webclient.gen.models.image_page_items import ImagePageItems as ImagePageItems
     from regula.facesdk.webclient.gen.models.image_source import ImageSource as ImageSource
     from regula.facesdk.webclient.gen.models.liveness_type import LivenessType as LivenessType
+    from regula.facesdk.webclient.gen.models.login_error import LoginError as LoginError
+    from regula.facesdk.webclient.gen.models.login_request import LoginRequest as LoginRequest
+    from regula.facesdk.webclient.gen.models.login_response import LoginResponse as LoginResponse
     from regula.facesdk.webclient.gen.models.match_and_search_request import MatchAndSearchRequest as MatchAndSearchRequest
     from regula.facesdk.webclient.gen.models.match_and_search_request_images_item import MatchAndSearchRequestImagesItem as MatchAndSearchRequestImagesItem
     from regula.facesdk.webclient.gen.models.match_and_search_response import MatchAndSearchResponse as MatchAndSearchResponse
@@ -248,6 +256,7 @@ else:
             ("__version__", __version__),
             ("__all__", __all__),
             """# import apis into sdk package
+from regula.facesdk.webclient.gen.api.authorization_api import AuthorizationApi as AuthorizationApi
 from regula.facesdk.webclient.gen.api.group_api import GroupApi as GroupApi
 from regula.facesdk.webclient.gen.api.healthcheck_api import HealthcheckApi as HealthcheckApi
 from regula.facesdk.webclient.gen.api.liveness20_api import Liveness20Api as Liveness20Api
@@ -317,6 +326,9 @@ from regula.facesdk.webclient.gen.models.image_page import ImagePage as ImagePag
 from regula.facesdk.webclient.gen.models.image_page_items import ImagePageItems as ImagePageItems
 from regula.facesdk.webclient.gen.models.image_source import ImageSource as ImageSource
 from regula.facesdk.webclient.gen.models.liveness_type import LivenessType as LivenessType
+from regula.facesdk.webclient.gen.models.login_error import LoginError as LoginError
+from regula.facesdk.webclient.gen.models.login_request import LoginRequest as LoginRequest
+from regula.facesdk.webclient.gen.models.login_response import LoginResponse as LoginResponse
 from regula.facesdk.webclient.gen.models.match_and_search_request import MatchAndSearchRequest as MatchAndSearchRequest
 from regula.facesdk.webclient.gen.models.match_and_search_request_images_item import MatchAndSearchRequestImagesItem as MatchAndSearchRequestImagesItem
 from regula.facesdk.webclient.gen.models.match_and_search_response import MatchAndSearchResponse as MatchAndSearchResponse
