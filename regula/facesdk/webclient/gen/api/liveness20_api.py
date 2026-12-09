@@ -91,6 +91,7 @@ class Liveness20Api:
 
         _response_types_map: Dict[str, Optional[str]] = {
             '204': None,
+            '401': "LoginError",
         }
         response_data = self.api_client.call_api(
             *_param,
@@ -162,6 +163,7 @@ class Liveness20Api:
 
         _response_types_map: Dict[str, Optional[str]] = {
             '204': None,
+            '401': "LoginError",
         }
         response_data = self.api_client.call_api(
             *_param,
@@ -233,6 +235,7 @@ class Liveness20Api:
 
         _response_types_map: Dict[str, Optional[str]] = {
             '204': None,
+            '401': "LoginError",
         }
         response_data = self.api_client.call_api(
             *_param,
@@ -280,6 +283,13 @@ class Liveness20Api:
         # process the body parameter
 
 
+        # set the HTTP header `Accept`
+        if 'Accept' not in _header_params:
+            _header_params['Accept'] = self.api_client.select_header_accept(
+                [
+                    'application/json'
+                ]
+            )
 
 
         # authentication setting
@@ -359,6 +369,7 @@ class Liveness20Api:
 
         _response_types_map: Dict[str, Optional[str]] = {
             '200': "TransactionInfo",
+            '401': "LoginError",
         }
         response_data = self.api_client.call_api(
             *_param,
@@ -426,6 +437,7 @@ class Liveness20Api:
 
         _response_types_map: Dict[str, Optional[str]] = {
             '200': "TransactionInfo",
+            '401': "LoginError",
         }
         response_data = self.api_client.call_api(
             *_param,
@@ -493,6 +505,7 @@ class Liveness20Api:
 
         _response_types_map: Dict[str, Optional[str]] = {
             '200': "TransactionInfo",
+            '401': "LoginError",
         }
         response_data = self.api_client.call_api(
             *_param,

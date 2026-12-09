@@ -15,6 +15,9 @@ with open("face2.jpg", "rb") as f:
     face_2_bytes = f.read()
 
 with FaceSdk(host=api_base_path) as sdk:
+    # sdk.api_client.default_headers = {
+    #     "Authorization": "123"
+    # }
     images = [
         MatchImage(index=1, data=face_1_bytes, type=ImageSource.LIVE),
         MatchImage(index=2, data=face_1_bytes, type=ImageSource.DOCUMENT_RFID),

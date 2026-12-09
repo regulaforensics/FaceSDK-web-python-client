@@ -2,6 +2,7 @@ regula/__init__.py
 regula/facesdk/__init__.py
 regula/facesdk/webclient/gen/__init__.py
 regula/facesdk/webclient/gen/api/__init__.py
+regula/facesdk/webclient/gen/api/authorization_api.py
 regula/facesdk/webclient/gen/api/group_api.py
 regula/facesdk/webclient/gen/api/healthcheck_api.py
 regula/facesdk/webclient/gen/api/liveness20_api.py
@@ -63,6 +64,9 @@ regula/facesdk/webclient/gen/models/image_page.py
 regula/facesdk/webclient/gen/models/image_page_items.py
 regula/facesdk/webclient/gen/models/image_source.py
 regula/facesdk/webclient/gen/models/liveness_type.py
+regula/facesdk/webclient/gen/models/login_error.py
+regula/facesdk/webclient/gen/models/login_request.py
+regula/facesdk/webclient/gen/models/login_response.py
 regula/facesdk/webclient/gen/models/match_and_search_request.py
 regula/facesdk/webclient/gen/models/match_and_search_request_images_item.py
 regula/facesdk/webclient/gen/models/match_and_search_response.py
