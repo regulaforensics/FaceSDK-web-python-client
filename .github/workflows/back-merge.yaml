@@ -8,7 +8,7 @@ on:
 
 jobs:
   back-merge:
-    uses: regulaforensics/reusable-workflows/.github/workflows/back-merge.yaml@f3b5d45e86f91e16ec63a238c71ec8394dd935c7 # main
+    uses: regulaforensics/reusable-workflows/.github/workflows/back-merge.yaml@d6de05a25c3dd13a0e9dd7d7b410b967d0e3ac5d # main
     with:
       source_branch: ${{ github.ref_name }}
       merge_pairs: "master:stable,stable:develop"
