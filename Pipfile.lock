@@ -774,11 +774,11 @@
         },
         "docutils": {
             "hashes": [
-                "sha256:25d013af9bf23bc1c7b2b093dff4208166c53a94786c9e447808335ef1185fea",
-                "sha256:746f5060322511280a1e50eb76846ed6bf2342984b2ac04dc42caa1a8d78799e"
+                "sha256:6a1fd7a2f948c0f79c004e7667a1e33a7bd201c3eacdcdede797bf5d5ac23d57",
+                "sha256:fec9e0c783ddf63dd47727924e28382f5ba2ceae089eb68f150781cd8c4a8bee"
             ],
             "markers": "python_version >= '3.9'",
-            "version": "==0.23"
+            "version": "==0.23.2"
         },
         "id": {
             "hashes": [
